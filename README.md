@@ -4,7 +4,6 @@
 # TO-DO
 - [ ] ForgeIt: AutoBot
 - [ ] MicroVM & Hypervisor (Unix)
-- [ ] JSON parser for C++
 - [ ] etc.
 
 ### Langs: 
